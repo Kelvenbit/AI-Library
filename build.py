@@ -38,7 +38,7 @@ for f in files:
     <nav>{nav}</nav>{body}<details><summary>原文与来源记录</summary><pre>{e(d.get('text',''))}</pre>
     <small>收录于 {saved}　<a href="post.json">完整元数据</a></small></details>""",'../../../'))
     cards.append(f'<section data-cat="{cat}"><a href="{path}"><div class="line"><strong>{cat}</strong><em>{score} / 10</em></div><h2>{title} ↗</h2><p>{summary}</p><small>{meta}　{tags}</small></a></section>')
-    links.append(f"- [{title}]({path}) · {cat} · {score}/10 · [{author} 原帖]({d['url']})")
+    links.append(f"- [{title}](https://kelvenbit.github.io/AI-Library/{path}) · {cat} · {score}/10 · [{author} 原帖]({d['url']})")
 opts=''.join(f'<option>{c}</option>' for c in sorted(cats))
 Path('index.html').write_text(page('目录',f"""<strong>收藏 / {len(cards):02}　　主题 / {len(cats):02}</strong><h1>AI 资料库</h1>
 <nav><input type="search" aria-label="搜索" placeholder="搜索标题、作者、标签或摘要"><select aria-label="分类"><option value="">全部主题</option>{opts}</select></nav>
@@ -50,4 +50,4 @@ let n=0;for(const s of document.querySelectorAll('section')){{
 s.hidden=!!((c.value&&s.dataset.cat!==c.value)||!s.textContent.toLowerCase().includes(q.value.trim().toLowerCase()));if(!s.hidden)n++
 }}document.querySelector('#empty').hidden=n>0}}
 </script>"""))
-Path('README.md').write_text('# AI 资料库\n\n下载或克隆后双击 index.html 离线阅读。GitHub 文件页显示 HTML 源码。\n\n'+'\n'.join(links)+'\n\n收录分数综合可操作性、证据质量、信息增量和 AI 相关性。配图归原作者所有。维护方式见 [AGENTS.md](AGENTS.md)。\n')
+Path('README.md').write_text('# AI 资料库\n\n[在线阅读资料库](https://kelvenbit.github.io/AI-Library/)\n\n下载或克隆后双击 index.html 离线阅读。GitHub 文件页显示 HTML 源码。\n\n'+'\n'.join(links)+'\n\n收录分数综合可操作性、证据质量、信息增量和 AI 相关性。配图归原作者所有。维护方式见 [AGENTS.md](AGENTS.md)。\n')
