@@ -1,0 +1,171 @@
+{
+  "url": "https://x.com/gognaa/status/2137959034422776174",
+  "id": "2137959034422776174",
+  "text": "Use these 20 game design tricks to make your game dangerously ADDICTIVE:\n\n(pro tip: give your AI the link to this post for faster implementation)\n\n#gamedesign #gamedev #indiedev",
+  "lang": "en",
+  "created_at": "Tue Dec 29 17:08:49 +0000 2026",
+  "likes": 13105,
+  "views": 1637783,
+  "bookmarks": 36400,
+  "replies": 194,
+  "retweets": 895,
+  "quotes": 120,
+  "author": "Gogna",
+  "profile": "https://x.com/gognaa",
+  "source": "X",
+  "via": "https://api.fxtwitter.com/gognaa/status/2137959034422776174",
+  "saved": "2026-12-31T10:44:55+08:00",
+  "published": "2026-12-29",
+  "title": "20 个游戏机制，怎么选、怎么试？",
+  "tags": [
+    "玩法原型",
+    "关卡设计",
+    "AI 编程提示"
+  ],
+  "summary": "从让玩家看懂一次失败，到让两条规则产生意外组合。按设计问题查找机制，点开原图可读英文实现提示。",
+  "score": 8,
+  "reason": "适合拿来做原型。每张图把规则、示意图、游戏案例和常见失误放在一起，能直接转成小实验。作者没有提供留存数据，具体数值只能当作试调起点。对 AI 开发的价值主要在于练习如何描述需求。",
+  "practice": "先试 09 + 14。在同一场战斗里，先只加攻击预警，观察玩家能否说清受伤原因。再加一键重试，记录从失败到重新操作的时间。分两次改，才能判断哪一步有帮助。",
+  "items": [
+    {
+      "group": "选择与代价",
+      "title": "风险与回报",
+      "note": "保留一条安全路线，把更多金币放在近路的尖刺旁。分岔之前就让玩家看清两条路的代价。",
+      "image": "images/01.jpg",
+      "original": "https://pbs.twimg.com/media/HatoGQjaMAAsxDF.jpg?name=orig"
+    },
+    {
+      "group": "选择与代价",
+      "title": "见好就收",
+      "note": "连胜奖励逐步翻倍，随时可以结算，失手只损失未结算部分。自动结算会替玩家做掉最有趣的决定。",
+      "image": "images/02.jpg",
+      "original": "https://pbs.twimg.com/media/HatoGutaMAAzWDi.jpg?name=orig"
+    },
+    {
+      "group": "操作反馈",
+      "title": "连击计时",
+      "note": "命中后刷新两秒倒计时并提高倍率。用音高提示连击层数，避免同一招无限续杯。",
+      "image": "images/03.jpg",
+      "original": "https://pbs.twimg.com/media/HatoHMGaIAAq2V9.jpg?name=orig"
+    },
+    {
+      "group": "操作反馈",
+      "title": "完美时机",
+      "note": "普通命中仍然有效，在中心留出约 100 毫秒的高奖励窗口。先确认玩家能看懂出手信号。",
+      "image": "images/04.jpg",
+      "original": "https://pbs.twimg.com/media/HatoHrFa4AEKcti.jpg?name=orig"
+    },
+    {
+      "group": "选择与代价",
+      "title": "升级三选一",
+      "note": "升级时暂停，让玩家在三种打法之间选。若有一项永远占优，就要重新设计选项。",
+      "image": "images/05.jpg",
+      "original": "https://pbs.twimg.com/media/HatoIJBaMAQpGCk.jpg?name=orig"
+    },
+    {
+      "group": "规则组合",
+      "title": "协同效应",
+      "note": "给道具加标签，例如油让火焰伤害倍增。观察玩家能否主动发现并构建组合。",
+      "image": "images/06.jpg",
+      "original": "https://pbs.twimg.com/media/HatoIvWaUAAnm68.jpg?name=orig"
+    },
+    {
+      "group": "规则组合",
+      "title": "循环克制",
+      "note": "让重装、远程、快速单位互相克制，用轮廓区分。混编后仍应给操作留出翻盘余地。",
+      "image": "images/07.jpg",
+      "original": "https://pbs.twimg.com/media/HatoJPQbEAA9CRP.jpg?name=orig"
+    },
+    {
+      "group": "选择与代价",
+      "title": "一份资源，两种用途",
+      "note": "治疗和强攻共用能量，命中才能补充。这样残血时玩家也要判断何时进攻。",
+      "image": "images/08.jpg",
+      "original": "https://pbs.twimg.com/media/HatoJvzbQAAgc2z.jpg?name=orig"
+    },
+    {
+      "group": "操作反馈",
+      "title": "危险预警",
+      "note": "先试 0.6 秒蓄力、0.1 秒打击、0.8 秒收招。不同攻击要有可辨认的起手，收招留给玩家反击。",
+      "image": "images/09.jpg",
+      "original": "https://pbs.twimg.com/media/HatoKPUaUAAtMQX.jpg?name=orig"
+    },
+    {
+      "group": "对局节奏",
+      "title": "短暂的强势期",
+      "note": "让一直追赶玩家的敌人反逃十秒，最后三秒提示即将结束。控制出现频率，保留反差。",
+      "image": "images/10.jpg",
+      "original": "https://pbs.twimg.com/media/HatoKvPbkAE7lsO.jpg?name=orig"
+    },
+    {
+      "group": "对局节奏",
+      "title": "追赶机会",
+      "note": "按实际落后距离给辅助道具，接近时逐渐撤掉。道具提供机会，仍由玩家完成超越。",
+      "image": "images/11.jpg",
+      "original": "https://pbs.twimg.com/media/HatoLN0a4AARpBD.jpg?name=orig"
+    },
+    {
+      "group": "对局节奏",
+      "title": "收缩空间",
+      "note": "开场留足探索空间，分阶段缩圈，提前标出下一片安全区。检查玩家是否有足够时间赶到。",
+      "image": "images/12.jpg",
+      "original": "https://pbs.twimg.com/media/HatoLtaaQAAAPWI.jpg?name=orig"
+    },
+    {
+      "group": "失败与进步",
+      "title": "还差多少",
+      "note": "失败页只画一条真实进度线，标出本次、最佳和终点。别伪造差一点成功的假象。",
+      "image": "images/13.jpg",
+      "original": "https://pbs.twimg.com/media/HatoMLeb0AAIrxc.jpg?name=orig"
+    },
+    {
+      "group": "失败与进步",
+      "title": "立即重试",
+      "note": "按一次键，在一秒内回到难点前。重置位置、计时和敌人状态，检查上局效果是否残留。",
+      "image": "images/14.jpg",
+      "original": "https://pbs.twimg.com/media/HatoMr3bsAAfgpt.jpg?name=orig"
+    },
+    {
+      "group": "选择与代价",
+      "title": "意外奖励",
+      "note": "每次都有基础回报，偶尔出现大奖，并设置保底。适用于局内免费奖励，避免绑定付费。",
+      "image": "images/15.jpg",
+      "original": "https://pbs.twimg.com/media/HatoNNqagAAPIIJ.jpg?name=orig"
+    },
+    {
+      "group": "失败与进步",
+      "title": "和自己的纪录赛跑",
+      "note": "每秒记录 20 次位置与朝向，用无碰撞的半透明影子回放个人最佳路线，实时显示时间差。",
+      "image": "images/16.jpg",
+      "original": "https://pbs.twimg.com/media/HatoNvzbQAA0uaZ.jpg?name=orig"
+    },
+    {
+      "group": "空间探索",
+      "title": "隐藏捷径",
+      "note": "用一枚金币暗示缺口，让走捷径也需要技巧。先试节省一成左右的路程时间。",
+      "image": "images/17.jpg",
+      "original": "https://pbs.twimg.com/media/HatoOODbQAAtsXQ.jpg?name=orig"
+    },
+    {
+      "group": "对局节奏",
+      "title": "张弛交替",
+      "note": "在大战后留 20 至 30 秒安静探索，再逐次提高强度。先画节奏曲线，再安排敌人。",
+      "image": "images/18.jpg",
+      "original": "https://pbs.twimg.com/media/HatoOuZakAAlUnL.jpg?name=orig"
+    },
+    {
+      "group": "空间探索",
+      "title": "用新能力打开旧区域",
+      "note": "先展示够不到的高台，获得抓钩后让路线自然经过旧地。抓钩在普通移动中也应有用。",
+      "image": "images/19.jpg",
+      "original": "https://pbs.twimg.com/media/HatoPOzbkAAeb_Y.jpg?name=orig"
+    },
+    {
+      "group": "规则组合",
+      "title": "让系统互相影响",
+      "note": "让火烧草、风助火、水灭火对所有对象生效。测试规则交叠时能否自然产生新解法。",
+      "image": "images/20.jpg",
+      "original": "https://pbs.twimg.com/media/HatoPvCbEAAQy1I.jpg?name=orig"
+    }
+  ]
+}
